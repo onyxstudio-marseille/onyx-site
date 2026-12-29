@@ -1,0 +1,310 @@
+[
+ {
+  "r": "home",
+  "path": "/"
+ },
+ {
+  "r": "studio",
+  "path": "/le-studio"
+ },
+ {
+  "r": "lips",
+  "path": "/maquillage-permanent-levres-marseille"
+ },
+ {
+  "r": "brows",
+  "path": "/maquillage-permanent-sourcils-marseille"
+ },
+ {
+  "r": "eyes",
+  "path": "/rehaussement-cils-regard-marseille"
+ },
+ {
+  "r": "skin",
+  "path": "/taches-de-rousseur-grains-de-beaute-marseille"
+ },
+ {
+  "r": "repair",
+  "path": "/dermopigmentation-reparatrice-marseille"
+ },
+ {
+  "r": "carte",
+  "path": "/tarifs-maquillage-permanent-marseille"
+ },
+ {
+  "r": "journal",
+  "path": "/journal"
+ },
+ {
+  "r": "formations",
+  "path": "/formations-browlift-marseille"
+ },
+ {
+  "r": "mentions-legales",
+  "path": "/mentions-legales"
+ },
+ {
+  "r": "confidentialite",
+  "path": "/confidentialite"
+ },
+ {
+  "r": "s-microshading",
+  "path": "/microshading-marseille"
+ },
+ {
+  "r": "s-ret-microshading",
+  "path": "/retouche-microshading-marseille"
+ },
+ {
+  "r": "s-ret-ms-sem",
+  "path": "/retouche-semestrielle-microshading-marseille"
+ },
+ {
+  "r": "s-ret-ms-an",
+  "path": "/retouche-annuelle-microshading-marseille"
+ },
+ {
+  "r": "s-lipblush",
+  "path": "/lipblush-marseille"
+ },
+ {
+  "r": "s-ret-lipblush",
+  "path": "/retouche-lipblush-marseille"
+ },
+ {
+  "r": "s-darklips",
+  "path": "/dark-lips-marseille"
+ },
+ {
+  "r": "s-ret-levres-an",
+  "path": "/retouche-annuelle-levres-marseille"
+ },
+ {
+  "r": "s-browlift",
+  "path": "/browlift-marseille"
+ },
+ {
+  "r": "s-lashlift",
+  "path": "/lash-lift-coreen-marseille"
+ },
+ {
+  "r": "s-combo",
+  "path": "/combo-regard-marseille"
+ },
+ {
+  "r": "s-freckles",
+  "path": "/taches-de-rousseur-marseille"
+ },
+ {
+  "r": "s-moles",
+  "path": "/grains-de-beaute-marseille"
+ },
+ {
+  "r": "s-areola",
+  "path": "/reconstruction-3d-areole-mammaire-dermopigmentation-reparatrice-marseille"
+ },
+ {
+  "r": "s-scars",
+  "path": "/dermopigmentation-reparatrice-des-cicatrices-mammaires-et-corporelles-marseille"
+ },
+ {
+  "r": "j-microshading-marseille-guide",
+  "path": "/journal/microshading-marseille-guide"
+ },
+ {
+  "r": "j-lip-blush-marseille-guide",
+  "path": "/journal/lip-blush-marseille-guide"
+ },
+ {
+  "r": "j-brow-lift-marseille",
+  "path": "/journal/brow-lift-marseille"
+ },
+ {
+  "r": "j-microshading-ou-microblading",
+  "path": "/journal/microshading-ou-microblading"
+ },
+ {
+  "r": "j-lip-blush-choisir-couleur",
+  "path": "/journal/lip-blush-choisir-couleur"
+ },
+ {
+  "r": "j-choisir-praticienne-maquillage-permanent-marseille",
+  "path": "/journal/choisir-praticienne-maquillage-permanent-marseille"
+ },
+ {
+  "r": "j-lash-lift-coreen-marseille",
+  "path": "/journal/lash-lift-coreen-marseille"
+ },
+ {
+  "r": "j-reconstruction-3d-areole-mammaire-marseille",
+  "path": "/journal/reconstruction-3d-areole-mammaire-marseille"
+ },
+ {
+  "r": "j-duree-microshading",
+  "path": "/journal/duree-microshading"
+ },
+ {
+  "r": "j-dark-lips-marseille",
+  "path": "/journal/dark-lips-marseille"
+ },
+ {
+  "r": "j-formation-brow-lift-marseille",
+  "path": "/journal/formation-brow-lift-marseille"
+ },
+ {
+  "r": "j-retouche-microshading-marseille",
+  "path": "/journal/retouche-microshading-marseille"
+ },
+ {
+  "r": "j-levres-foncees-dark-lips",
+  "path": "/journal/levres-foncees-dark-lips"
+ },
+ {
+  "r": "j-maquillage-permanent-mariage",
+  "path": "/journal/maquillage-permanent-mariage"
+ },
+ {
+  "r": "j-maquillage-permanent-questionnaire-sante",
+  "path": "/journal/maquillage-permanent-questionnaire-sante"
+ },
+ {
+  "r": "j-lash-lift-ou-extensions",
+  "path": "/journal/lash-lift-ou-extensions"
+ },
+ {
+  "r": "j-dermopigmentation-apres-reconstruction-mammaire",
+  "path": "/journal/dermopigmentation-apres-reconstruction-mammaire"
+ },
+ {
+  "r": "j-microshading-peau-grasse",
+  "path": "/journal/microshading-peau-grasse"
+ },
+ {
+  "r": "j-cicatrisation-lip-blush",
+  "path": "/journal/cicatrisation-lip-blush"
+ },
+ {
+  "r": "j-sourcils-clairsemes-marseille",
+  "path": "/journal/sourcils-clairsemes-marseille"
+ },
+ {
+  "r": "j-lip-blush-bouton-de-fievre",
+  "path": "/journal/lip-blush-bouton-de-fievre"
+ },
+ {
+  "r": "j-microshading-soleil-marseille",
+  "path": "/journal/microshading-soleil-marseille"
+ },
+ {
+  "r": "j-hygiene-tracabilite-maquillage-permanent",
+  "path": "/journal/hygiene-tracabilite-maquillage-permanent"
+ },
+ {
+  "r": "j-maquillage-permanent-ete-marseille",
+  "path": "/journal/maquillage-permanent-ete-marseille"
+ },
+ {
+  "r": "j-combo-regard-marseille",
+  "path": "/journal/combo-regard-marseille"
+ },
+ {
+  "r": "j-dermopigmentation-reparatrice-marseille",
+  "path": "/journal/dermopigmentation-reparatrice-marseille"
+ },
+ {
+  "r": "j-phase-fantome-microshading",
+  "path": "/journal/phase-fantome-microshading"
+ },
+ {
+  "r": "j-lip-blush-ou-injections",
+  "path": "/journal/lip-blush-ou-injections"
+ },
+ {
+  "r": "j-preparer-seance-microshading",
+  "path": "/journal/preparer-seance-microshading"
+ },
+ {
+  "r": "j-duree-lip-blush",
+  "path": "/journal/duree-lip-blush"
+ },
+ {
+  "r": "j-pigments-evolution-couleur",
+  "path": "/journal/pigments-evolution-couleur"
+ },
+ {
+  "r": "j-taches-de-rousseur-marseille",
+  "path": "/journal/taches-de-rousseur-marseille"
+ },
+ {
+  "r": "j-cicatrices-dermopigmentation",
+  "path": "/journal/cicatrices-dermopigmentation"
+ },
+ {
+  "r": "j-sourcil-morphologie-visage",
+  "path": "/journal/sourcil-morphologie-visage"
+ },
+ {
+  "r": "j-lip-blush-questions-frequentes",
+  "path": "/journal/lip-blush-questions-frequentes"
+ },
+ {
+  "r": "j-brow-lift-ou-microshading",
+  "path": "/journal/brow-lift-ou-microshading"
+ },
+ {
+  "r": "j-maquillage-permanent-irm",
+  "path": "/journal/maquillage-permanent-irm"
+ },
+ {
+  "r": "j-grain-de-beaute-semi-permanent",
+  "path": "/journal/grain-de-beaute-semi-permanent"
+ },
+ {
+  "r": "j-premier-rendez-vous-dermopigmentation-reparatrice",
+  "path": "/journal/premier-rendez-vous-dermopigmentation-reparatrice"
+ },
+ {
+  "r": "j-duree-brow-lift",
+  "path": "/journal/duree-brow-lift"
+ },
+ {
+  "r": "j-entretenir-brow-lift",
+  "path": "/journal/entretenir-brow-lift"
+ },
+ {
+  "r": "j-maquillage-permanent-apres-50-ans",
+  "path": "/journal/maquillage-permanent-apres-50-ans"
+ },
+ {
+  "r": "j-densite-taches-de-rousseur",
+  "path": "/journal/densite-taches-de-rousseur"
+ },
+ {
+  "r": "j-areole-3d-illusion-relief",
+  "path": "/journal/areole-3d-illusion-relief"
+ },
+ {
+  "r": "j-brow-lift-teinture",
+  "path": "/journal/brow-lift-teinture"
+ },
+ {
+  "r": "j-maquillage-permanent-aix-aubagne-cassis-la-ciotat",
+  "path": "/journal/maquillage-permanent-aix-aubagne-cassis-la-ciotat"
+ },
+ {
+  "r": "j-apres-cancer-du-sein-dermopigmentation",
+  "path": "/journal/apres-cancer-du-sein-dermopigmentation"
+ },
+ {
+  "r": "j-maquillage-permanent-douleur",
+  "path": "/journal/maquillage-permanent-douleur"
+ },
+ {
+  "r": "j-dermopigmentation-reparatrice-questions",
+  "path": "/journal/dermopigmentation-reparatrice-questions"
+ },
+ {
+  "r": "j-questions-avant-maquillage-permanent",
+  "path": "/journal/questions-avant-maquillage-permanent"
+ }
+]

@@ -1,0 +1,14 @@
+# Chaque mardi matin et le 1er de chaque mois, demande à Netlify de reconstruire le site :
+# l'article de la semaine apparaît dans le Journal et la couverture de l'accueil suit le mois et la saison.
+name: Article du mardi
+on:
+  schedule:
+    - cron: "5 7 * * 2"   # mardi 7 h 05 UTC = 8 h 05 en hiver, 9 h 05 en été (heure de Paris)
+    - cron: "5 7 1 * *"   # le 1er du mois : nouvelle couverture
+  workflow_dispatch: {}    # bouton « Run workflow » pour lancer à la main
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reconstruire le site sur Netlify
+        run: curl -fsS -X POST -d '{}' "${{ secrets.NETLIFY_BUILD_HOOK }}"
