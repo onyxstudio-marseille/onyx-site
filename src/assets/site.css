@@ -78,9 +78,10 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:
 @media(max-width:860px){.hd{padding-bottom:22px}.hm{visibility:visible}.pn{display:none}.hr{padding:10px 12px}}
 .mnu{position:fixed;inset:0;z-index:40;background:#000;color:#fff;display:flex;flex-direction:column;padding:24px clamp(20px,6vw,60px);overflow:auto;animation:rise .4s ease both}
 .mnu .x{align-self:flex-end;font:500 11px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;background:none;border:0;color:#fff;min-height:44px;cursor:pointer}
-.mnu .mls{max-width:560px;width:100%;margin:10px auto 0}
-.mnu .mls a{display:block;font-family:"Bodoni Moda",serif;font-size:clamp(23px,5.6vw,30px);line-height:1.1;color:#F6F1E8;text-decoration:none;padding:15px 0;border-bottom:1px solid #241f1c}
-.mnu .mls a:first-child{border-top:1px solid #241f1c}.mnu .mls a:hover,.mnu .mls a:focus-visible{font-style:italic}
+.mnu .mls{max-width:560px;width:100%;margin:26px auto 0}
+.mnu .mls a{display:block;font-family:"Bodoni Moda",serif;font-size:clamp(23px,5.6vw,30px);line-height:1.1;color:#F6F1E8;text-decoration:none;padding:13px 0;border-bottom:1px solid #241f1c}
+.mnu .mls a{display:flex!important;align-items:baseline;justify-content:space-between;gap:16px}.mnu .mls a .msub{margin:0;white-space:nowrap}.mnu .mls a:first-child{border-top:1px solid #241f1c}
+.mnu .mmn{max-width:560px;width:100%;margin:12px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}.mnu .mmn a{font:400 11.5px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cbbfae;text-decoration:none;padding:10px 0}.mnu .mls a:hover,.mnu .mls a:focus-visible{font-style:italic}
 .mnu .cap{color:#C5B29B;margin:22px auto 0;max-width:560px;width:100%}
 .mnu .mft{max-width:560px;width:100%;margin:28px auto 10px;display:flex;flex-direction:column;gap:14px;align-items:stretch;text-align:center}
 .mnu .mft .mbk{display:block;background:#F6F1E8;color:#000;font:500 11px Jost,sans-serif;letter-spacing:.3em;text-transform:uppercase;padding:17px;text-decoration:none}
