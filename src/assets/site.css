@@ -287,6 +287,15 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:
 .jtx{background:#F6F1E8;display:grid;place-items:center}.jtx span{font:italic 400 28px "Bodoni Moda",serif;color:#3A0D12;padding:20px;text-align:center}
 .ft{background:#000;color:#cbbfae;padding:clamp(50px,7vw,100px) var(--gx) 34px}
 .fl{font-family:"Bodoni Moda",serif;font-optical-sizing:none;font-variation-settings:"opsz" 28;font-weight:500;color:#F6F1E8;font-size:clamp(84px,23vw,320px);letter-spacing:.06em;line-height:.85;text-align:center;border-bottom:1px solid #2e2724;padding-bottom:30px}
+.ftg{font-family:"Bodoni Moda",serif;font-style:italic;color:#F6F1E8;text-align:center;font-size:clamp(17px,2.2vw,22px);line-height:1.45;margin:30px 0 0}
+.fst{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);max-width:760px;margin:46px auto 0;text-align:center;font-size:14px;line-height:1.7}
+.fst p{margin:0}.fsn{font-size:11px!important;letter-spacing:.32em;text-transform:uppercase;color:#F6F1E8;margin-bottom:12px!important}.fsn span{color:#8a7d70;letter-spacing:.12em;text-transform:none}
+.frdv{text-align:center;color:#8a7d70;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:34px 0 0}
+.fco,.fnv,.fbt{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;text-align:center}
+.fco{margin-top:18px;font-size:15px}.fco a,.fnv a,.fbt a{color:#cbbfae;text-decoration:none}.fco a{color:#F6F1E8;border-bottom:1px solid rgba(246,241,232,.3);padding-bottom:2px}
+.fnv{margin-top:40px;padding-top:30px;border-top:1px solid #2e2724;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.fbt{margin-top:28px;font-size:11px;color:#6f655b;letter-spacing:.06em}.fbt a{color:#8a7d70}
+@media(max-width:600px){.fst{grid-template-columns:1fr;gap:30px}.fnv{gap:10px 18px;letter-spacing:.16em;font-size:11px}}
 .fc{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:30px;margin-top:34px;font-size:14px}
 .fc a{display:block;text-decoration:none;margin:8px 0;color:#cbbfae}.fc .cap{color:#F6F1E8;margin-bottom:12px}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(88vh,820px);background:var(--onyx);color:var(--ivory)}
