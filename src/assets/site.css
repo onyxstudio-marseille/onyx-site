@@ -326,6 +326,12 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:
 .uni{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
 .uni a{background:var(--bg);padding:26px 22px 22px;text-decoration:none;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;transition:background .4s}
 .uni a:hover{background:var(--soft)}.uni h3{font-size:30px}.uni small{color:var(--mute)}
+.rls{background:#F6F1E8}.rls .rh{font-family:"Bodoni Moda",serif;font-weight:400;font-size:clamp(28px,4vw,46px);margin:6px 0 28px}
+.rba{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.5vw,16px);margin-bottom:clamp(8px,1.5vw,16px)}
+.rgr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,45%),1fr));gap:clamp(8px,1.5vw,16px)}
+.rfig{margin:0}.rfig img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#e9e2d6}
+.rfig figcaption{font:400 10.5px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#7a6e62;margin-top:9px}
+.rnt{margin-top:26px;max-width:640px}
 .frame{aspect-ratio:4/5;border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:16px;color:var(--mute);font-size:13px;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(197,178,155,.12) 14px 15px)}
 .dark .frame,.bdx .frame,.choc .frame{border-color:rgba(246,241,232,.25);color:#cbbfae}
 .quote{font-family:"Bodoni Moda",serif;font-style:italic;font-size:clamp(26px,3.6vw,44px);line-height:1.2;max-width:22ch}
