@@ -48,7 +48,7 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:
 .pub{overflow-x:clip}
 .cback{display:inline-block;font-size:13px;letter-spacing:.04em;color:var(--ink,#111);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:8px 16px;margin:0 0 22px}
 .h1s{font-style:normal;display:block;margin-top:.6em;font-family:"Jost",sans-serif;font-size:clamp(12px,1.3vw,15px);font-weight:400;letter-spacing:.22em;text-transform:uppercase;line-height:1.6}
-.mnu .msub{display:block;font-family:"Bodoni Moda",serif;font-style:italic;font-size:clamp(15px,3.6vw,20px);line-height:1.3;color:#C9A9AE;margin:2px 0 4px}
+.mnu .msub{display:block;font:400 10.5px Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a39585;margin-top:6px;font-style:normal}
 .nm1{white-space:nowrap}
 .hnote{background:#F6F1E8;padding:clamp(26px,4vw,40px) var(--gx);border-bottom:1px solid #131110}.hnote p{max-width:var(--measure);margin:0 auto;text-align:center}.hnote .cap{margin-bottom:10px;color:#8A1E2E}
 .legal{padding:clamp(48px,7vw,96px) var(--gx);max-width:calc(var(--measure) + 2*var(--gx));margin:0 auto}.legal h2{font-size:clamp(24px,3vw,32px);margin:36px 0 10px}.legal p{line-height:1.7}.tbc{background:#F6E7C9;padding:0 4px}
@@ -78,8 +78,13 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:
 @media(max-width:860px){.hd{padding-bottom:22px}.hm{visibility:visible}.pn{display:none}.hr{padding:10px 12px}}
 .mnu{position:fixed;inset:0;z-index:40;background:#000;color:#fff;display:flex;flex-direction:column;padding:24px clamp(20px,6vw,60px);overflow:auto;animation:rise .4s ease both}
 .mnu .x{align-self:flex-end;font:500 11px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;background:none;border:0;color:#fff;min-height:44px;cursor:pointer}
-.mnu a{font-family:"Bodoni Moda",serif;font-size:clamp(34px,8vw,60px);line-height:1.15;color:#fff;text-decoration:none;padding:6px 0}
-.mnu a:hover{font-style:italic}.mnu .cap{color:#C5B29B;margin-top:26px}
+.mnu .mls{max-width:560px;width:100%;margin:10px auto 0}
+.mnu .mls a{display:block;font-family:"Bodoni Moda",serif;font-size:clamp(23px,5.6vw,30px);line-height:1.1;color:#F6F1E8;text-decoration:none;padding:15px 0;border-bottom:1px solid #241f1c}
+.mnu .mls a:first-child{border-top:1px solid #241f1c}.mnu .mls a:hover,.mnu .mls a:focus-visible{font-style:italic}
+.mnu .cap{color:#C5B29B;margin:22px auto 0;max-width:560px;width:100%}
+.mnu .mft{max-width:560px;width:100%;margin:28px auto 10px;display:flex;flex-direction:column;gap:14px;align-items:stretch;text-align:center}
+.mnu .mft .mbk{display:block;background:#F6F1E8;color:#000;font:500 11px Jost,sans-serif;letter-spacing:.3em;text-transform:uppercase;padding:17px;text-decoration:none}
+.mnu .mft p{margin:0;font:400 12px Jost,sans-serif;letter-spacing:.12em;color:#8a7d70}.mnu .mft p a{color:#cbbfae;text-decoration:none}
 .pub .btn{border-radius:0;text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:500;min-height:48px;padding:12px 28px}
 .pub .btn.fill{background:#000;color:#fff;border-color:#000}
 .pub .fb .btn,.pub .spread .btn{color:#fff}.pub .fb .btn.fill,.pub .spread .btn.fill{background:#fff;color:#000;border-color:#fff}
