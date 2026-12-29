@@ -1,6 +1,6 @@
 # ONYX Studio — site public
 
-Site de https://www.onyxstudio.fr, maquillage permanent à Marseille.
+Site de https://onyxstudio.fr, maquillage permanent à Marseille.
 
 - `src/` : toutes les pages du site, y compris les articles du Journal à venir.
 - `build.py` : assemble le site du jour dans `public/` (articles parus, Journal, « À lire aussi »,

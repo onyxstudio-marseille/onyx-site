@@ -15,7 +15,7 @@ except Exception:  # pragma: no cover
 if len(sys.argv) > 1:  # test : python3 build.py 2027-02-10
     NOW = datetime.fromisoformat(sys.argv[1])
 
-SRC, OUT, SITE = 'src', 'public', 'https://www.onyxstudio.fr'
+SRC, OUT, SITE = 'src', 'public', 'https://onyxstudio.fr'
 EDN = {'hiver': 'The Winter Edit', 'printemps': 'The Spring Edit', 'ete': 'The Summer Edit', 'automne': 'The Autumn Edit'}
 
 
