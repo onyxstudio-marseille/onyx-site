@@ -1,194 +1,197 @@
-[
- {
-  "id": "cons-ms",
-  "n": "Microshading — Consultation conseil",
-  "p": "Offerte",
-  "dur": "20 min",
-  "when": "",
-  "slug": ""
- },
- {
-  "id": "microshading",
-  "n": "Microshading — Signature poudrée",
-  "p": "250 €",
-  "dur": "2 h",
-  "when": "",
-  "slug": "microshading-marseille"
- },
- {
-  "id": "ret-microshading",
-  "n": "Microshading — Retouche fixatrice",
-  "p": "60 €",
-  "dur": "1 h 30",
-  "when": "4 à 6 semaines après la création",
-  "slug": "retouche-microshading-marseille"
- },
- {
-  "id": "ret-ms-sem",
-  "n": "Microshading — Retouche semestrielle",
-  "p": "90 €",
-  "dur": "2 h",
-  "when": "",
-  "slug": "retouche-semestrielle-microshading-marseille"
- },
- {
-  "id": "ret-ms-an",
-  "n": "Microshading — Retouche annuelle",
-  "p": "150 €",
-  "dur": "2 h",
-  "when": "",
-  "slug": "retouche-annuelle-microshading-marseille"
- },
- {
-  "id": "cons-lb",
-  "n": "Lip Blush — Consultation conseil",
-  "p": "Offerte",
-  "dur": "20 min",
-  "when": "",
-  "slug": ""
- },
- {
-  "id": "lipblush",
-  "n": "Lip Blush — Haute Couture",
-  "p": "300 €",
-  "dur": "2 h 30",
-  "when": "",
-  "slug": "lipblush-marseille"
- },
- {
-  "id": "ret-lipblush",
-  "n": "Lip Blush — Retouche fixatrice",
-  "p": "60 €",
-  "dur": "2 h",
-  "when": "4 à 6 semaines après la création",
-  "slug": "retouche-lipblush-marseille"
- },
- {
-  "id": "darklips",
-  "n": "Dark Lips — Neutralisation & Éclat",
-  "p": "350 €",
-  "dur": "2 h 30",
-  "when": "",
-  "slug": "dark-lips-marseille"
- },
- {
-  "id": "ret-levres-an",
-  "n": "Lip Blush — Retouche annuelle",
-  "p": "180 €",
-  "dur": "2 h",
-  "when": "",
-  "slug": "retouche-annuelle-levres-marseille"
- },
- {
-  "id": "restru",
-  "n": "Restructuration Signature — Création de ligne",
-  "p": "30 €",
-  "dur": "30 min",
-  "when": "",
-  "slug": ""
- },
- {
-  "id": "restru-t",
-  "n": "Restructuration Signature — Avec teinture",
-  "p": "40 €",
-  "dur": "45 min",
-  "when": "",
-  "slug": ""
- },
- {
-  "id": "epil",
-  "n": "Épilation des sourcils — Entretien",
-  "p": "22 €",
-  "dur": "30 min",
-  "when": "dernière épilation chez ONYX il y a 1 mois maximum",
-  "slug": ""
- },
- {
-  "id": "browlift",
-  "n": "Brow Lift Signature — Restructuration & épilation",
-  "p": "40 €",
-  "dur": "1 h",
-  "when": "",
-  "slug": "browlift-marseille"
- },
- {
-  "id": "teinture",
-  "n": "Brow Lift Deluxe — Restructuration, épilation & teinture",
-  "p": "50 €",
-  "dur": "1 h",
-  "when": "",
-  "slug": ""
- },
- {
-  "id": "lashlift",
-  "n": "Lash Lift Coréen — Avec teinture",
-  "p": "80 €",
-  "dur": "1 h 10",
-  "when": "",
-  "slug": "lash-lift-coreen-marseille"
- },
- {
-  "id": "combo",
-  "n": "Combo Regard — Brow Lift & Lash Lift Coréen",
-  "p": "100 €",
-  "dur": "1 h 40",
-  "when": "",
-  "slug": "combo-regard-marseille"
- },
- {
-  "id": "freckles",
-  "n": "Taches de rousseur",
-  "p": "De 130 € à 150 €",
-  "dur": "1 h à 1 h 30",
-  "when": "",
-  "slug": "taches-de-rousseur-marseille"
- },
- {
-  "id": "ret-freckles",
-  "n": "Taches de rousseur — Retouche",
-  "p": "60 €",
-  "dur": "1 h",
-  "when": "",
-  "slug": ""
- },
- {
-  "id": "moles",
-  "n": "Grain de beauté — Création sur mesure",
-  "p": "60 € · +15 € par grain supplémentaire",
-  "dur": "45 min",
-  "when": "",
-  "slug": "grains-de-beaute-marseille"
- },
- {
-  "id": "cons-rep",
-  "n": "Dermopigmentation réparatrice — Consultation & étude personnalisée",
-  "p": "Sans tarif fixe",
-  "dur": "20 à 30 min",
-  "when": "",
-  "slug": ""
- },
- {
-  "id": "areola",
-  "n": "Aréoles mammaires — Reconstruction unilatérale ou bilatérale",
-  "p": "Sur devis",
-  "dur": "1 h",
-  "when": "",
-  "slug": "reconstruction-3d-areole-mammaire-dermopigmentation-reparatrice-marseille"
- },
- {
-  "id": "scars",
-  "n": "Cicatrices — Harmonisation pigmentaire",
-  "p": "Sur devis",
-  "dur": "1 h",
-  "when": "",
-  "slug": "dermopigmentation-reparatrice-des-cicatrices-mammaires-et-corporelles-marseille"
- },
- {
-  "id": "formation",
-  "n": "Formation professionnelle Brow Lift",
-  "p": "De 200 € à 650 €",
-  "dur": "",
-  "when": "",
-  "slug": "formations-browlift-marseille"
- }
-]
+{
+ "tagline": "Sublimer sans transformer. Révéler sans figer.",
+ "services": [
+  {
+   "id": "cons-ms",
+   "n": "Microshading — Consultation conseil",
+   "p": "Offerte",
+   "dur": "20 min",
+   "when": "",
+   "slug": ""
+  },
+  {
+   "id": "microshading",
+   "n": "Microshading — Signature poudrée",
+   "p": "250 €",
+   "dur": "2 h",
+   "when": "",
+   "slug": "microshading-marseille"
+  },
+  {
+   "id": "ret-microshading",
+   "n": "Microshading — Retouche fixatrice",
+   "p": "60 €",
+   "dur": "1 h 30",
+   "when": "4 à 6 semaines après la création",
+   "slug": "retouche-microshading-marseille"
+  },
+  {
+   "id": "ret-ms-sem",
+   "n": "Microshading — Retouche semestrielle",
+   "p": "90 €",
+   "dur": "2 h",
+   "when": "",
+   "slug": "retouche-semestrielle-microshading-marseille"
+  },
+  {
+   "id": "ret-ms-an",
+   "n": "Microshading — Retouche annuelle",
+   "p": "150 €",
+   "dur": "2 h",
+   "when": "",
+   "slug": "retouche-annuelle-microshading-marseille"
+  },
+  {
+   "id": "cons-lb",
+   "n": "Lip Blush — Consultation conseil",
+   "p": "Offerte",
+   "dur": "20 min",
+   "when": "",
+   "slug": ""
+  },
+  {
+   "id": "lipblush",
+   "n": "Lip Blush — Haute Couture",
+   "p": "300 €",
+   "dur": "2 h 30",
+   "when": "",
+   "slug": "lipblush-marseille"
+  },
+  {
+   "id": "ret-lipblush",
+   "n": "Lip Blush — Retouche fixatrice",
+   "p": "60 €",
+   "dur": "2 h",
+   "when": "4 à 6 semaines après la création",
+   "slug": "retouche-lipblush-marseille"
+  },
+  {
+   "id": "darklips",
+   "n": "Dark Lips — Neutralisation & Éclat",
+   "p": "350 €",
+   "dur": "2 h 30",
+   "when": "",
+   "slug": "dark-lips-marseille"
+  },
+  {
+   "id": "ret-levres-an",
+   "n": "Lip Blush — Retouche annuelle",
+   "p": "180 €",
+   "dur": "2 h",
+   "when": "",
+   "slug": "retouche-annuelle-levres-marseille"
+  },
+  {
+   "id": "restru",
+   "n": "Restructuration Signature — Création de ligne",
+   "p": "30 €",
+   "dur": "30 min",
+   "when": "",
+   "slug": ""
+  },
+  {
+   "id": "restru-t",
+   "n": "Restructuration Signature — Avec teinture",
+   "p": "40 €",
+   "dur": "45 min",
+   "when": "",
+   "slug": ""
+  },
+  {
+   "id": "epil",
+   "n": "Épilation des sourcils — Entretien",
+   "p": "22 €",
+   "dur": "30 min",
+   "when": "dernière épilation chez ONYX il y a 1 mois maximum",
+   "slug": ""
+  },
+  {
+   "id": "browlift",
+   "n": "Brow Lift Signature — Restructuration & épilation",
+   "p": "40 €",
+   "dur": "1 h",
+   "when": "",
+   "slug": "browlift-marseille"
+  },
+  {
+   "id": "teinture",
+   "n": "Brow Lift Deluxe — Restructuration, épilation & teinture",
+   "p": "50 €",
+   "dur": "1 h",
+   "when": "",
+   "slug": ""
+  },
+  {
+   "id": "lashlift",
+   "n": "Lash Lift Coréen — Avec teinture",
+   "p": "80 €",
+   "dur": "1 h 10",
+   "when": "",
+   "slug": "lash-lift-coreen-marseille"
+  },
+  {
+   "id": "combo",
+   "n": "Combo Regard — Brow Lift & Lash Lift Coréen",
+   "p": "100 €",
+   "dur": "1 h 40",
+   "when": "",
+   "slug": "combo-regard-marseille"
+  },
+  {
+   "id": "freckles",
+   "n": "Taches de rousseur",
+   "p": "De 130 € à 150 €",
+   "dur": "1 h à 1 h 30",
+   "when": "",
+   "slug": "taches-de-rousseur-marseille"
+  },
+  {
+   "id": "ret-freckles",
+   "n": "Taches de rousseur — Retouche",
+   "p": "60 €",
+   "dur": "1 h",
+   "when": "",
+   "slug": ""
+  },
+  {
+   "id": "moles",
+   "n": "Grain de beauté — Création sur mesure",
+   "p": "60 € · +15 € par grain supplémentaire",
+   "dur": "45 min",
+   "when": "",
+   "slug": "grains-de-beaute-marseille"
+  },
+  {
+   "id": "cons-rep",
+   "n": "Dermopigmentation réparatrice — Consultation & étude personnalisée",
+   "p": "Sans tarif fixe",
+   "dur": "20 à 30 min",
+   "when": "",
+   "slug": ""
+  },
+  {
+   "id": "areola",
+   "n": "Aréoles mammaires — Reconstruction unilatérale ou bilatérale",
+   "p": "Sur devis",
+   "dur": "1 h",
+   "when": "",
+   "slug": "reconstruction-3d-areole-mammaire-dermopigmentation-reparatrice-marseille"
+  },
+  {
+   "id": "scars",
+   "n": "Cicatrices — Harmonisation pigmentaire",
+   "p": "Sur devis",
+   "dur": "1 h",
+   "when": "",
+   "slug": "dermopigmentation-reparatrice-des-cicatrices-mammaires-et-corporelles-marseille"
+  },
+  {
+   "id": "formation",
+   "n": "Formation professionnelle Brow Lift",
+   "p": "De 200 € à 650 €",
+   "dur": "",
+   "when": "",
+   "slug": "formations-browlift-marseille"
+  }
+ ]
+}
