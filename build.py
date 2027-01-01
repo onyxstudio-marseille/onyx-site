@@ -35,7 +35,11 @@ pub = sorted([a for a in arts if datetime.fromisoformat(a['date']).date() <= tod
 hidden = {a['path'] for a in arts} - {a['path'] for a in pub}
 
 shutil.rmtree(OUT, ignore_errors=True)
-shutil.copytree(SRC, OUT, ignore=shutil.ignore_patterns('journal-data.json', 'pages.json', 'covers.json'))
+shutil.copytree(SRC, OUT, ignore=shutil.ignore_patterns('journal-data.json', 'pages.json', 'covers.json', 'tarifs-base.json'))
+
+# Tarifs : repris du Manager (prix et durées)
+import tarifs
+tarifs.run(OUT, SRC)
 for p in hidden:
     shutil.rmtree(OUT + p, ignore_errors=True)
 
